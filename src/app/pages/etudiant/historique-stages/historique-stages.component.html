@@ -1,0 +1,9 @@
+<h3>Historique des Stages</h3>
+
+<div class="historique-card" *ngFor="let s of stages">
+  <p><strong>Entreprise :</strong> {{ s.entreprise }}</p>
+  <p><strong>Stage :</strong> {{ s.stage }}</p>
+  <p><strong>Période :</strong> {{ s.dateDebut }} → {{ s.dateFin }}</p>
+  <p><strong>Statut :</strong> {{ s.statut }}</p>
+  <a *ngIf="s.pdfCertificat" [href]="s.pdfCertificat" target="_blank">📄 Télécharger Certificat</a>
+</div>

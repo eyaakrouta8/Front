@@ -1,0 +1,29 @@
+<div class="login-page">
+  <div class="login-card">
+
+    <h2>Créer un compte</h2>
+
+    <form>
+      <input type="text" placeholder="Nom complet" [(ngModel)]="nom" name="nom" required>
+      <input type="email" placeholder="Email" [(ngModel)]="email" name="email" required>
+      <input type="password" placeholder="Mot de passe" [(ngModel)]="password" name="password" required>
+      <input type="password" placeholder="Confirmer mot de passe" [(ngModel)]="confirmPassword" name="confirmPassword" required>
+
+      <select [(ngModel)]="selectedRole" name="role" required>
+        <option value="">Type de compte!</option>
+        <option value="ETUDIANT">Étudiant</option>
+        <option value="ENTREPRISE">Entreprise</option>
+        <option value="ENCADRANT">Encadrant</option>
+        <option value="ADMIN">Admin</option>
+      </select>
+
+      <button type="button" class="btn-primary" (click)="register()">Créer un compte</button>
+    </form>
+
+    <p class="divider">ou</p>
+    <button class="btn-secondary" [routerLink]="['/login']">
+      Se connecter
+    </button>
+
+  </div>
+</div>

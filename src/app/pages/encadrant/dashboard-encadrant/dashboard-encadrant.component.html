@@ -1,0 +1,35 @@
+<div class="page">
+  <div class="card">
+
+    <!-- Header avec nav et déconnexion -->
+    <div class="header">
+      <h2>Espace Encadrant</h2>
+      <div class="nav">
+        <a routerLink="/encadrant">Accueil</a>
+        <a routerLink="/encadrant/profil">Profil</a>
+        <a routerLink="/encadrant/stages">Stages</a>
+        <button class="btn-deconnexion" (click)="deconnexion()">Déconnexion</button>
+      </div>
+    </div>
+
+    <!-- Stats dashboard -->
+    <div class="stats">
+      <div class="stat-box">
+        <h3>12</h3>
+        <p>Stages encadrés</p>
+      </div>
+      <div class="stat-box">
+        <h3>5</h3>
+        <p>Étudiants suivis</p>
+      </div>
+      <div class="stat-box">
+        <h3>3</h3>
+        <p>Rapports en attente</p>
+      </div>
+    </div>
+
+    <!-- Affichage des pages enfants: Profil / Stages -->
+    <router-outlet></router-outlet>
+
+  </div>
+</div>

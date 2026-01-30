@@ -1,0 +1,35 @@
+<div class="dashboard-admin">
+
+  <!-- Header avec bouton Retour déplacé -->
+  <div class="header-admin">
+    <h1>Dashboard Admin</h1>
+    <button class="btn retour" (click)="retourLogin()">Retour</button>
+  </div>
+
+  <!-- Section Utilisateurs -->
+  <section class="card">
+    <h2>Utilisateurs</h2>
+    <div class="ajouter-form">
+      <input type="text" placeholder="Nom" [(ngModel)]="nouveauNom">
+      <input type="text" placeholder="Rôle" [(ngModel)]="nouveauRole">
+      <button class="btn" (click)="ajouterUtilisateur()">Ajouter</button>
+    </div>
+    <ul>
+      <li *ngFor="let u of utilisateurs">
+        {{ u.nom }} - {{ u.role }}
+        <button class="btn small" (click)="supprimerUtilisateur(u.id)">Supprimer</button>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Section Offres de Stage -->
+  <section class="card">
+    <h2>Offres de Stage</h2>
+    <ul>
+      <li *ngFor="let o of offres">
+        {{ o.titre }} - {{ o.description }} ({{ o.duree }})
+      </li>
+    </ul>
+  </section>
+
+</div>

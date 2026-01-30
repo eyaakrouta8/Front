@@ -1,0 +1,44 @@
+<div class="page">
+  <div class="card">
+
+    <div class="header">
+      <h2>Offres de stage</h2>
+      <button type="button" class="btn-primary" (click)="ouvrirForm()">+ Ajouter une offre</button>
+    </div>
+
+    <div class="stats">
+      <div class="stat-box" *ngFor="let offre of offres; let i = index">
+        <h3>{{ offre.titre }}</h3>
+        <p>{{ offre.description }}</p>
+        <p><strong>Durée:</strong> {{ offre.duree }} mois</p>
+        <p><strong>Poste:</strong> {{ offre.poste }}</p>
+
+        <div style="margin-top: 10px;">
+          <button type="button" class="btn-primary" (click)="editOffre(offre, i)">Modifier</button>
+          <button type="button" class="btn-deconnexion" (click)="deleteOffre(offre)">Supprimer</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL AJOUT / EDIT -->
+    <div class="modal" *ngIf="showForm">
+      <div class="modal-card">
+        <h3>{{ editMode ? 'Modifier l\'offre' : 'Ajouter une offre' }}</h3>
+
+        <input type="text" placeholder="Titre" [(ngModel)]="nouvelleOffre.titre">
+        <input type="text" placeholder="Description" [(ngModel)]="nouvelleOffre.description">
+        <input type="number" placeholder="Durée (mois)" [(ngModel)]="nouvelleOffre.duree">
+        <input type="text" placeholder="Poste" [(ngModel)]="nouvelleOffre.poste">
+
+        <div class="modal-buttons">
+          <button type="button" class="btn-primary" (click)="ajouterOuEditerOffre()">
+            {{ editMode ? 'Modifier' : 'Ajouter' }}
+          </button>
+          <button type="button" class="btn-deconnexion" (click)="fermerForm()">Annuler</button>
+        </div>
+      </div>
+    </div>
+
+    <router-outlet></router-outlet>
+  </div>
+</div>

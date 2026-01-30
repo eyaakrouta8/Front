@@ -1,0 +1,18 @@
+<div class="student-page">
+  <div class="top-bar">
+    <h2>Bienvenue Étudiant </h2>
+    <button class="logout-btn" (click)="logout()">Déconnexion</button>
+  </div>
+
+  <div class="nav-cards">
+    <a routerLink="profil" class="card">👤 Profil</a>
+    <a routerLink="cv" class="card">📄 CV</a>
+    <a routerLink="candidatures" class="card">📂 Candidatures</a>
+    <a routerLink="historique" class="card">🕘 Historique</a>
+  </div>
+
+  <div class="student-content">
+    <!-- هنا يظهر content الفرعي -->
+    <router-outlet></router-outlet>
+  </div>
+</div>

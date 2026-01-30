@@ -1,0 +1,41 @@
+.profil-card {
+  background: white;
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+.profil-card p {
+  margin: 8px 0;
+  font-weight: 500;
+}
+
+input {
+  padding: 5px 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-left: 5px;
+}
+
+.edit-btn, .save-btn, .cancel-btn {
+  background: linear-gradient(135deg,#f5bdd9,#ddd);
+  border: none;
+  padding: 8px 15px;
+  border-radius: 12px;
+  color: #2c3e50;
+  cursor: pointer;
+  margin-top: 10px;
+  margin-right: 5px;
+  transition: 0.3s;
+}
+
+.edit-btn:hover, .save-btn:hover, .cancel-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.cancel-btn {
+  background: #f2f2f2;
+  color: #333;
+}

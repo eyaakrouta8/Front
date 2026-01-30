@@ -1,0 +1,15 @@
+<div class="stages-container">
+  <h2>Mes Stages</h2>
+  <table>
+    <tr>
+      <th>Titre</th>
+      <th>Étudiant</th>
+      <th>Date</th>
+    </tr>
+    <tr *ngFor="let stage of stages">
+      <td>{{ stage.titre }}</td>
+      <td>{{ stage.etudiant }}</td>
+      <td>{{ stage.date }}</td>
+    </tr>
+  </table>
+</div>

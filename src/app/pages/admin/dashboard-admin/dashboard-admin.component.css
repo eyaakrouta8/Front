@@ -1,0 +1,91 @@
+.dashboard-admin {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #fff0f5, #ffffff);
+}
+
+
+/* Header avec bouton retour déplacé */
+.header-admin {
+  display: flex;
+  justify-content: space-between; /* titre à gauche, bouton à droite */
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.header-admin h1 {
+  color: #ff4f87;
+  font-size: 2rem;
+}
+
+.header-admin .btn.retour {
+  background-color: #ff4f87;
+  color: #ffffff;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.header-admin .btn.retour:hover {
+  background-color: #bbb;
+}
+
+/* Card sections */
+.card {
+  background: #ffffff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+/* Ajouter form */
+.ajouter-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.ajouter-form input {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #f0a7a7;
+}
+
+.ajouter-form button {
+  padding: 8px 16px;
+  background: #ff4f87;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.ajouter-form button:hover {
+  background: #f296d3;
+}
+
+/* Listes */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+  border-bottom: 1px solid #e6b1b1;
+  border-radius: 6px;
+  margin-bottom: 5px;
+}
+
+button.small {
+  padding: 4px 10px;
+  font-size: 13px;
+}

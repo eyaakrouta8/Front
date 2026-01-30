@@ -1,0 +1,22 @@
+<h3>Mon CV</h3>
+
+<div class="cv-card">
+  <p><strong>Nom :</strong> {{ etudiant.nom }}</p>
+  <p><strong>Prénom :</strong> {{ etudiant.prenom }}</p>
+  <p><strong>Email :</strong> {{ etudiant.email }}</p>
+  <p><strong>Spécialité :</strong> {{ etudiant.specialite }}</p>
+
+  <!-- Upload PDF -->
+  <div class="upload-section">
+    <label class="upload-btn">
+      📤 Upload CV (PDF)
+      <input type="file" (change)="onFileSelected($event)" accept="application/pdf" hidden>
+    </label>
+
+    <!-- Affichage du PDF chargé -->
+    <div *ngIf="etudiant.cvUrl" class="pdf-preview">
+      <p>CV chargé :</p>
+      <a [href]="etudiant.cvUrl" target="_blank">Voir le PDF</a>
+    </div>
+  </div>
+</div>

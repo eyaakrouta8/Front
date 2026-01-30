@@ -1,0 +1,14 @@
+<div class="dashboard-page">
+  <h2>👨‍🏫 Espace Encadrant</h2>
+
+  <nav>
+    <a routerLink="./profil" routerLinkActive="active">Profil</a>
+    <a routerLink="./stages" routerLinkActive="active">Stages</a>
+    <button (click)="logout()">Logout</button>
+  </nav>
+
+  <hr>
+
+  <!-- ⚡ Affichage des sous-pages -->
+  <router-outlet></router-outlet>
+</div>

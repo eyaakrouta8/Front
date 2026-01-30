@@ -1,0 +1,37 @@
+<div class="profil-container">
+  <h2>Mon Profil</h2>
+
+  <div class="profile-card">
+
+    <!-- Affichage -->
+    <div *ngIf="!editMode" class="info">
+      <p><strong>Nom :</strong> {{ profil.nom }}</p>
+      <p><strong>Email :</strong> {{ profil.email }}</p>
+      <p><strong>Téléphone :</strong> {{ profil.telephone }}</p>
+      <p><strong>Adresse :</strong> {{ profil.adresse }}</p>
+      <p><strong>Spécialité :</strong> {{ profil.specialite }}</p>
+      <div class="actions">
+        <button class="btn" (click)="toggleEdit()">Modifier</button>
+      </div>
+    </div>
+
+    <!-- Formulaire édition -->
+    <div *ngIf="editMode" class="edit-form">
+      <label>Nom:</label>
+      <input type="text" [(ngModel)]="profil.nom">
+      <label>Email:</label>
+      <input type="email" [(ngModel)]="profil.email">
+      <label>Téléphone:</label>
+      <input type="text" [(ngModel)]="profil.telephone">
+      <label>Adresse:</label>
+      <input type="text" [(ngModel)]="profil.adresse">
+      <label>Spécialité:</label>
+      <input type="text" [(ngModel)]="profil.specialite">
+      <div class="actions">
+        <button class="btn" (click)="save()">Save</button>
+        <button class="btn secondary" (click)="toggleEdit()">Annuler</button>
+      </div>
+    </div>
+
+  </div>
+</div>

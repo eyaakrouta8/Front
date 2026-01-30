@@ -1,0 +1,40 @@
+<div class="page">
+
+  <div class="card">
+
+    <!-- ===== HEADER ===== -->
+    <div class="header">
+      <h2>Dashboard Entreprise</h2>
+
+      <!-- Nav et déconnexion -->
+      <div class="nav">
+        <a routerLink="profil" routerLinkActive="active">Profil</a>
+        <a routerLink="offres" routerLinkActive="active">Offres de stage</a>
+        <a routerLink="candidatures" routerLinkActive="active">Candidatures reçues</a>
+
+        <button class="btn-deconnexion" routerLink="/login">Déconnexion</button>
+      </div>
+    </div>
+
+    <!-- ===== STATS / CONTENU ===== -->
+    <div class="stats">
+      <div class="stat-box">
+        <h3>12</h3>
+        <p>Offres publiées</p>
+      </div>
+      <div class="stat-box">
+        <h3>34</h3>
+        <p>Candidatures reçues</p>
+      </div>
+      <div class="stat-box">
+        <h3>5</h3>
+        <p>Stagiaires en cours</p>
+      </div>
+    </div>
+
+    <!-- ===== PLACE POUR LE CONTENU DYNAMIQUE ===== -->
+    <router-outlet></router-outlet>
+
+  </div>
+
+</div>

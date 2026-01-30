@@ -1,0 +1,23 @@
+.historique-card {
+  background: white;
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+.historique-card p {
+  margin: 6px 0;
+  font-weight: 500;
+}
+
+.historique-card a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #2c3e50;
+  text-decoration: underline;
+}
+
+.historique-card a:hover {
+  color: #f5bdd9;
+}

@@ -1,0 +1,27 @@
+<h3>Mon Profil</h3>
+
+<div class="profil-card">
+
+  <!-- Mode lecture -->
+  <div *ngIf="!editMode">
+    <p><strong>Nom :</strong> {{ etudiant.nom }}</p>
+    <p><strong>Prénom :</strong> {{ etudiant.prenom }}</p>
+    <p><strong>Email :</strong> {{ etudiant.email }}</p>
+    <p><strong>Téléphone :</strong> {{ etudiant.telephone }}</p>
+    <p><strong>Spécialité :</strong> {{ etudiant.specialite }}</p>
+    <button class="edit-btn" (click)="toggleEdit()">✏️ Modifier Profil</button>
+  </div>
+
+  <!-- Mode édition -->
+  <div *ngIf="editMode">
+    <p><strong>Nom :</strong> <input [(ngModel)]="etudiant.nom"></p>
+    <p><strong>Prénom :</strong> <input [(ngModel)]="etudiant.prenom"></p>
+    <p><strong>Email :</strong> <input [(ngModel)]="etudiant.email"></p>
+    <p><strong>Téléphone :</strong> <input [(ngModel)]="etudiant.telephone"></p>
+    <p><strong>Spécialité :</strong> <input [(ngModel)]="etudiant.specialite"></p>
+
+    <button class="save-btn" (click)="saveProfil()">💾 Sauvegarder</button>
+    <button class="cancel-btn" (click)="toggleEdit()">❌ Annuler</button>
+  </div>
+
+</div>

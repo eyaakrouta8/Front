@@ -1,0 +1,27 @@
+<h3>Mes Candidatures</h3>
+
+<div class="candidature-card" *ngFor="let c of candidatures">
+  <p><strong>Entreprise :</strong> {{ c.entreprise }}</p>
+  <p><strong>Stage :</strong> {{ c.stage }}</p>
+  <p><strong>Date :</strong> {{ c.date }}</p>
+  <p><strong>Statut :</strong>
+    <span [ngClass]="{
+      'status-pending': c.statut === 'En attente',
+      'status-accepted': c.statut === 'Acceptée',
+      'status-rejected': c.statut === 'Refusée'
+    }">{{ c.statut }}</span>
+  </p>
+
+  <button class="details-btn" (click)="c.showDetails = !c.showDetails">
+    {{ c.showDetails ? 'Masquer Détails' : 'Voir Détails' }}
+  </button>
+
+  <div *ngIf="c.showDetails" class="details-section">
+    <p><strong>Adresse :</strong> {{ c.adresse }}</p>
+    <p><strong>Contact :</strong> {{ c.contact }}</p>
+    <p><strong>Description :</strong> {{ c.description }}</p>
+    <p><strong>Durée :</strong> {{ c.duree }}</p>
+    <p><strong>Commentaires :</strong> {{ c.commentaires }}</p>
+    <a *ngIf="c.pdfUrl" [href]="c.pdfUrl" target="_blank">📄 Télécharger Offre</a>
+  </div>
+</div>

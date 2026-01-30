@@ -1,0 +1,31 @@
+<div class="login-page">
+  <div class="login-card">
+
+    <h2>Connexion</h2>
+
+    <form>
+      <input type="email" placeholder="Email" [(ngModel)]="email" name="email" required>
+      <input type="password" placeholder="Mot de passe" [(ngModel)]="password" name="password" required>
+
+      <select [(ngModel)]="selectedRole" name="role" required>
+        <option value="">Choisissez un rôle</option>
+        <option value="ETUDIANT">Étudiant</option>
+        <option value="ENTREPRISE">Entreprise</option>
+        <option value="ENCADRANT">Encadrant</option>
+        <option value="ADMIN">Admin</option>
+      </select>
+
+      <button type="button" class="btn-primary" (click)="login()">
+        Se connecter
+      </button>
+    </form>
+
+    <p class="divider">ou</p>
+
+    <!-- Bouton register corrigé -->
+    <button class="btn-secondary" [routerLink]="['/register']">
+      Créer un compte
+    </button>
+
+  </div>
+</div>
